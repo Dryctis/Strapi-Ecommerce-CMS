@@ -1,0 +1,36 @@
+{
+    "kind": "collectionType",
+    "collectionName": "variants",
+    "info": {
+        "singularName": "variant",
+        "pluralName": "variants",
+        "displayName": "Variant"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "SKU": {
+            "type": "string"
+        },
+        "Price": {
+            "type": "decimal"
+        },
+        "StockQuantity": {
+            "type": "integer"
+        },
+        "Attribute1": {
+            "type": "string"
+        },
+        "Attribute2": {
+            "type": "string"
+        },
+        "product": {
+            "type": "relation",
+            "relation": "manyToOne",
+            "target": "api::product.product",
+            "inversedBy": "variants"
+        }
+    }
+}
